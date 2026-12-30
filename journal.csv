@@ -1,0 +1,10 @@
+ID_LOG,NOM_JOB,DEBUT,STATUT,LIGNES_ECRITES,MESSAGE
+16,Reconciliation,2026-12-29 23:45:28,OK,,Source=6768514.83 Jour=6768514.83 Mois=6768514.83
+15,Load_DW_Mensuel,2026-12-29 23:45:27,OK,2121.0,Chargement termine
+14,Load_DW_Ventes,2026-12-29 23:45:24,OK,2155.0,Chargement termine
+13,Reconciliation,2026-12-29 19:06:42,OK,,Source=6768514.83 Jour=6768514.83 Mois=6768514.83
+12,Load_DW_Mensuel,2026-12-29 19:06:41,OK,2121.0,Chargement termine
+11,Load_DW_Ventes,2026-12-29 19:06:39,OK,2155.0,Chargement termine
+10,Reconciliation,2026-12-29 14:25:21,OK,,Source=6768514.83 Jour=6768514.83 Mois=6768514.83
+9,Load_DW_Mensuel,2026-12-29 14:25:19,OK,2101.0,Chargement termine
+8,Load_DW_Ventes,2026-12-29 14:25:16,OK,2155.0,Chargement termine
